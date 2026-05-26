@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap");
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #fff8f0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+    font-family: "Playfair Display", serif;
+}
+
+#hero {
+    height: 60vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?q=80&w=1964") no-repeat center center;
+    background-size: cover;
+}
+
+.btn-primary {
+    background-color: #a0522d;
+    /* A warm sienna brown */
+    border-color: #a0522d;
+    font-weight: 500;
+    padding: 10px 25px;
+}
+
+.btn-primary:hover {
+    background-color: #8b4513;
+    border-color: #8b4513;
+}
+
+.card {
+    border: none;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+    color: #5c4033;
+}
